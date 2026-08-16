@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["closure","conversion","dependability","error","flexibility","future_proofing","iterator","naming","newtype","option_result","predictability","smart_ptr","string","trait_pattern","type_safety"]};

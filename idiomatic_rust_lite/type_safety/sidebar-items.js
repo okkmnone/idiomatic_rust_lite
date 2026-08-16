@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["Bitflags","Builder","ConsumingBuilder","CustomTypeArgs","NewtypeDistinction","NonConsumingBuilder","NonExhaustiveStruct","TypeState"]};

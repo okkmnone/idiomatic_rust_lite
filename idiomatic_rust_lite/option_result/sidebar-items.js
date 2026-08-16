@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["IfLet","LetElse","MatchExhaustive","OptionAndThen","OptionFlatten","OptionIsSome","OptionMap","OptionOkOr","OptionTranspose","OptionUnwrapOr","OptionUnwrapOrElse","QuestionMark","ResultAndThen","ResultMap","ResultMapErr","ResultOrElse","ResultTranspose","ResultUnwrapOrDefault"]};

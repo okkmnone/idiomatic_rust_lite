@@ -1,0 +1,2 @@
+createSrcSidebar('[["idiomatic_rust_lite",["",[],["closure.rs","conversion.rs","dependability.rs","error.rs","flexibility.rs","future_proofing.rs","iterator.rs","lib.rs","naming.rs","newtype.rs","option_result.rs","predictability.rs","smart_ptr.rs","string.rs","trait_pattern.rs","type_safety.rs"]]]]');
+//{"start":19,"fragment_lengths":[280]}

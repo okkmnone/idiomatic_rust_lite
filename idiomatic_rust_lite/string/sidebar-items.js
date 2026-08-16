@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["CowStr","FormatMacro","Parse","ReturnString","StrMethods","StrSlice","StringCreation","TakeRefStr"]};

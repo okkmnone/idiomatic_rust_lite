@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["CallerControl","DynTraitObjects","ExposeIntermediate","GenericMinimize","ImplAsRef","ImplIntoIterator","SizedWhere"]};

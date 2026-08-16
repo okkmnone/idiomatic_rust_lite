@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["ErrorEnum","NonExhaustive","QuestionMark","ResultAlias","Transparent"]};

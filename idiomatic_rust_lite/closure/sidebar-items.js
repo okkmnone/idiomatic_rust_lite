@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["BoxedFnReturn","CallbackPattern","FnExample","FnMutExample","FnOnceExample","ImplFnArg","ImplFnReturn","MoveClosure"]};

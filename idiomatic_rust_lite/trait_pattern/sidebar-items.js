@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["DynTrait","FromForInto","Generics","ImplTraitArg","ImplTraitReturn","NonExhaustiveEnum","SealedTrait","TraitUpcasting","TryFromExample"]};

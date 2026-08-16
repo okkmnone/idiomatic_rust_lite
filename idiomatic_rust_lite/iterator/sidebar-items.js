@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["All","Any","BoxedIteratorReturn","Chain","Collect","Count","Enumerate","Filter","Find","Flatten","Fold","ImplIteratorReturn","IteratorTrait","Map","Skip","Sum","Take","Zip"]};

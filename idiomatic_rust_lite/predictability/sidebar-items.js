@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["ConversionOnSpecific","DerefForSmartPtr","IntoInner","MethodOverFn","NewAndDefault","NoOutParam","StaticConstructor"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["DocHidden","NewtypeHide","NoDuplicateBounds","PrivateFields","PubCrate","SealedTrait"]};

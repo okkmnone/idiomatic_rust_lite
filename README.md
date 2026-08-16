@@ -1,1 +1,1 @@
-# idiomatic_rust_lite
+A concise `crate` for idiomatic reference, documenting common Rust paradigms.
